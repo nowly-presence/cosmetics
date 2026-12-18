@@ -1,0 +1,12 @@
+{
+  "id": "zone-demo",
+  "type": "cosmetic",
+  "slot": "style",
+  "library": 1,
+  "name": { "en": "Clickable square" },
+  "description": { "en": "A square that changes colour when clicked." },
+  "legendary": false,
+  "offers": [
+    { "key": "demo-2027", "kind": "gift", "opensOn": "2027-01-01", "closesOn": "2027-01-07", "title": { "en": "A little gift" }, "status": "draft" }
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+retired/
+.env
+.dev-key.json
+.dev-state.json
+*-sheet.png
+*.log
+.DS_Store
+src/
+models/
+lib/

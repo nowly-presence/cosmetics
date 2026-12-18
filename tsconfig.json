@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ES2022"
+    ],
+    "types": [],
+    "strict": true,
+    "noEmit": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "paths": {
+      "@nowly/shared/*": [
+        "../shared/src/*"
+      ],
+      "@/lib/scene/*": [
+        "../../apps/extension/src/lib/scene/*"
+      ]
+    }
+  },
+  "include": [
+    "globals.d.ts",
+    "src",
+    "lib"
+  ],
+  "exclude": [
+    "lib/**/*.test.ts"
+  ]
+}
